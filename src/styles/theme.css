@@ -1,0 +1,100 @@
+:root {
+  --color-aubergine: #302036;
+  --color-champagne: #C7A66A;
+  --color-antique-rose: #AC7278;
+  --color-obsidian-plum: #1B1420;
+  --color-warm-ivory: #FCF9F3;
+  --color-pearl-cream: #F2ECE3;
+  --color-rose-beige: #E7D8CE;
+  --color-deep-charcoal: #29242A;
+  --color-muted-taupe: #756C70;
+  --color-soft-champagne: #DDD0BE;
+
+  /* Mandatory Developer Credit Gradient — independent of brand palette */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Marcellus', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-luxury: 4px;
+  --shadow-restrained: 0 12px 36px -14px rgba(27, 20, 32, 0.12);
+  --shadow-elevated: 0 24px 60px -20px rgba(27, 20, 32, 0.24);
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-deep-charcoal);
+  background-color: var(--color-warm-ivory);
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.font-luxury-serif {
+  font-family: var(--font-serif);
+}
+
+.font-luxury-display {
+  font-family: var(--font-display);
+}
+
+.font-luxury-sans {
+  font-family: var(--font-sans);
+}
+
+/* Architectural arch frame */
+.arch-frame {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.champagne-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(199, 166, 106, 0.55) 25%,
+    rgba(199, 166, 106, 0.9) 50%,
+    rgba(199, 166, 106, 0.55) 75%,
+    transparent 100%
+  );
+}
+
+/* Mandatory Legendary One Attribution styling */
+.legendary-one-credit {
+  color: #22C8F4;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.legendary-one-credit:hover {
+  filter: brightness(1.12);
+}
+
+.legendary-one-credit:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--color-champagne);
+  outline-offset: 2px;
+}
